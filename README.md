@@ -1,5 +1,5 @@
-# Plan your night
+# Moved
 
-A simple booking page for Dark Sky Hill in Coonabarabran: skywatching nights, the Carmichael Caves heritage tour, and stays at Dark Sky Eco Retreat.
+This page is now **Plan your experience**: https://darkskyeco.github.io/plan-your-experience/
 
-Live at [https://darkskyeco.github.io/plan-your-night/](https://darkskyeco.github.io/plan-your-night/).
+This repo only holds a redirect so the old plan-your-night address (and #heritage links) keep working. The page itself lives in the Darkskyeco/plan-your-experience repo.
